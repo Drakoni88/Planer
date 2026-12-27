@@ -2,3 +2,17 @@
 
 input[type=color]{height:48px;max-width:180px;padding:4px;cursor:pointer}#categoryModal{width:min(94vw,440px)}.repeat-check{display:flex;align-items:center;gap:10px;font-size:15px;padding:8px 0}.repeat-check input{width:20px;height:20px}.view-switch{margin:12px 0}.overview-grid{display:grid;grid-template-columns:repeat(7,minmax(120px,1fr));gap:7px;overflow-x:auto}.overview-day{min-height:145px;background:#ffffff13;border:1px solid #ffffff20;border-radius:10px;padding:8px;cursor:pointer;min-width:0}.overview-day.chosen{border-color:#8bbcff}.overview-chip{border-left:4px solid;padding:4px 5px;background:#ffffff14;border-radius:5px;margin-top:6px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px}.month-grid{grid-template-columns:repeat(7,minmax(95px,1fr))}.month-grid .overview-day{min-height:115px}@media(max-width:700px){.overview-grid{grid-template-columns:repeat(7,minmax(115px,1fr));overflow:visible;width:max-content}.month-grid{grid-template-columns:repeat(7,minmax(78px,1fr))}.card:has(.overview-grid){overflow-x:auto}}
 [hidden]{display:none!important}
+
+/* Jasny, perłowy kalendarz – pozostałe zakładki zachowują kosmiczne tło. */
+body:has(#view .timeline) #view > .card:first-child,body:has(#view .overview-grid) #view > .card:first-child{background:#f8f8f4;color:#17191e;border-color:#e0e1dc}
+body:has(#view .timeline) #view > .card:first-child .muted,body:has(#view .overview-grid) #view > .card:first-child .muted{color:#565d65}
+body:has(#view .timeline) #view > .card:first-child button:not(.primary),body:has(#view .overview-grid) #view > .card:first-child button:not(.primary){background:#fff;color:#252a32;border-color:#cdd0d2}
+body:has(#view .timeline) #view > .card:first-child .view-switch .primary,body:has(#view .overview-grid) #view > .card:first-child .view-switch .primary{background:#3576d8;color:#fff}
+.timeline{background:#fff;border-left-color:#c8cbd0}.hour{border-top-color:#e5e6e9}.hour span{color:#323943}.event-block.top{color:#151c2a;background:color-mix(in srgb,var(--event-color) 20%,#fff 80%)}.event-block.top small{color:#394354}.event-block.under{background:#d7dbe0}
+.overview-day,.week-day{background:#fff;color:#161a20;border:1px solid #e0e2e4}.overview-day.chosen{outline:2px solid #3878d3}.overview-chip,.week-chip{background:#f0f1f3;color:#171c24}.overview-day small,.week-day .muted{color:#565d66}
+.overview-day.day-saturday,.week-day.day-saturday{background:#eceef0}.overview-day.day-saturday>strong,.week-day.day-saturday>strong,.daynav .day-saturday{color:#737981!important}
+.overview-day.day-holiday,.week-day.day-holiday{background:#fff0f0}.overview-day.day-holiday>strong,.week-day.day-holiday>strong,.daynav .day-holiday{color:#c52934!important}
+.daynav button.day-saturday{color:#737981!important;background:#f0f0f0!important}.daynav button.day-holiday{color:#c52934!important;background:#fff0f0!important}.daynav button.active{outline:2px solid #3576d8!important;outline-offset:-2px}
+.holiday-name{display:block;color:#b7212e;font-size:11px;line-height:1.3;margin:4px 0;font-weight:650}
+.calendar-day-info{padding:10px 12px;border:1px solid #e0e2e4;background:#fff;border-radius:10px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}.calendar-day-info.day-holiday{background:#fff0f0;color:#c52934}.calendar-day-info.day-saturday{background:#eceef0;color:#737981}.calendar-day-info button{font-size:12px;padding:5px 8px}
+body:has(#view .week-table) #view .week-table{background:#f8f8f4;padding:8px;border-radius:12px}
